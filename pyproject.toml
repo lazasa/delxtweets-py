@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "delete-tweet-py"
+version = "0.0.1"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "autopep8>=2.3.2",
+    "python-dateutil>=2.9.0.post0",
+    "tweepy>=4.16.0",
+]
+
+[tool.setuptools]
+py-modules = ["delete_tweets", "main"]
